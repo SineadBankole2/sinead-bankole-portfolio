@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio Documentation | Sinead Bankole</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@400;500;600&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="portfolio-footer text-center">
+        <div class="container">
+            <h1>Portfolio Documentation</h1>
+            <p>Data Visualisation – CA2</p>
+            <p>Sinead Bankole | X00211681</p>
+
+            <a href="index.html" class="btn btn-light mt-3">
+                Back to Portfolio
+            </a>
+        </div>
+    </header>
+
+    <main class="container py-5">
+
+        <!-- Project Overview -->
+        <section class="documentation-card">
+
+            <h2>1. Project Overview</h2>
+
+            <p>
+                This project is a responsive, interactive personal
+                portfolio website developed using HTML, CSS,
+                JavaScript and Bootstrap 5.
+            </p>
+
+            <p>
+                The purpose of the website is to showcase my academic
+                background, technical skills, university projects,
+                professional experience, achievements and personal
+                interests to potential employers.
+            </p>
+
+            <p>
+                The website was developed from scratch without using
+                a pre-built website template.
+            </p>
+
+        </section>
+
+        <!-- Bootstrap Components -->
+        <section class="documentation-card">
+
+            <h2>2. Bootstrap Components</h2>
+
+            <div class="table-responsive">
+
+                <table class="table table-bordered align-middle">
+
+                    <thead>
+                        <tr>
+                            <th>Component</th>
+                            <th>Implementation</th>
+                            <th>Purpose</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Navbar</td>
+                            <td>Main navigation menu</td>
+                            <td>
+                                Provides easy access to each section
+                                of the portfolio.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Collapse</td>
+                            <td>Mobile navigation</td>
+                            <td>
+                                Reduces clutter on smaller screens.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Grid System</td>
+                            <td>Rows and responsive columns</td>
+                            <td>
+                                Adapts the layout to desktop,
+                                tablet and mobile devices.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Cards</td>
+                            <td>Featured projects</td>
+                            <td>
+                                Organises project information into
+                                consistent visual containers.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Accordion</td>
+                            <td>Education and module grades</td>
+                            <td>
+                                Allows users to expand academic
+                                results when required.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Modal</td>
+                            <td>Contact details</td>
+                            <td>
+                                Displays additional contact information
+                                without leaving the page.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Buttons</td>
+                            <td>Navigation and interactive actions</td>
+                            <td>
+                                Provides clear and consistent
+                                interaction controls.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Badges</td>
+                            <td>Project and employment status</td>
+                            <td>
+                                Highlights important information
+                                such as current employment.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Responsive Table</td>
+                            <td>Academic module results</td>
+                            <td>
+                                Presents structured information
+                                clearly across screen sizes.
+                            </td>
+                        </tr>
+
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- Custom JavaScript -->
+        <section class="documentation-card">
+
+            <h2>3. Custom JavaScript Features</h2>
+
+            <h3>3.1 Interactive Project Filtering</h3>
+
+            <p>
+                The projects section contains custom JavaScript
+                filtering buttons that allow users to display
+                projects according to their selected category.
+            </p>
+
+            <p>
+                JavaScript event listeners detect the selected
+                category and compare it with the data-category
+                attribute of each project. Matching projects
+                remain visible while unrelated projects are hidden.
+            </p>
+
+            <p>
+                The number of visible projects is dynamically
+                updated whenever a different category is selected.
+                The active filter button also changes visually
+                to communicate the current selection.
+            </p>
+
+            <p>
+                This feature improves usability by allowing
+                employers to quickly identify projects relevant
+                to their interests without scrolling through
+                every project.
+            </p>
+
+            <h3>3.2 Copy Email Address</h3>
+
+            <p>
+                The contact modal contains a custom JavaScript
+                feature that allows visitors to copy my email
+                address directly to their clipboard.
+            </p>
+
+            <p>
+                An event listener detects when the copy button
+                is clicked. The Clipboard API copies the email
+                address and dynamically displays a confirmation
+                message.
+            </p>
+
+            <p>
+                The button temporarily changes to indicate that
+                the action was successful before returning to
+                its original appearance. An error message is
+                displayed if clipboard access is unavailable.
+            </p>
+
+            <p>
+                This feature reduces unnecessary manual typing
+                and provides immediate feedback to the user.
+            </p>
+
+            <p>
+                Both features were implemented using custom
+                JavaScript rather than relying solely on
+                Bootstrap's built-in interactive components.
+            </p>
+
+        </section>
+
+        <!-- Design Decisions -->
+        <section class="documentation-card">
+
+            <h2>4. Design Decisions</h2>
+
+            <h3>4.1 Colour Scheme</h3>
+
+            <p>
+                A burgundy, blush pink and cream colour palette
+                was selected to create a professional yet
+                personalised visual identity.
+            </p>
+
+            <p>
+                Burgundy provides emphasis for headings,
+                navigation and important actions. Cream and
+                white backgrounds provide visual separation,
+                while blush pink is used for supporting
+                decorative elements.
+            </p>
+
+            <div class="row g-3 my-3">
+
+                <div class="col-6 col-md-3">
+                    <div class="colour-sample"
+                         style="background:#541d30;color:white;">
+                        Burgundy<br>#541D30
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="colour-sample"
+                         style="background:#8d4a60;color:white;">
+                        Rose<br>#8D4A60
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="colour-sample"
+                         style="background:#f3dfe5;">
+                        Blush Pink<br>#F3DFE5
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="colour-sample"
+                         style="background:#faf7f2;">
+                        Cream<br>#FAF7F2
+                    </div>
+                </div>
+
+            </div>
+
+            <h3>4.2 Typography</h3>
+
+            <p>
+                Playfair Display was selected for headings
+                to establish an elegant visual hierarchy.
+                Poppins was used for body text because of
+                its clean and modern appearance.
+            </p>
+
+            <h3>4.3 Layout and Visual Hierarchy</h3>
+
+            <p>
+                Consistent spacing, section headings, icons,
+                cards and background colours were used
+                throughout the website to improve readability
+                and maintain visual consistency.
+            </p>
+
+            <p>
+                The career timeline communicates employment
+                history in a structured format, while grouped
+                skill cards allow visitors to identify relevant
+                technical and professional abilities.
+            </p>
+
+            <h3>4.4 User Experience</h3>
+
+            <p>
+                The website uses a single-page layout with
+                anchor navigation to reduce unnecessary
+                navigation between pages. Interactive elements
+                were selected according to their practical
+                purpose rather than purely for decoration.
+            </p>
+
+        </section>
+
+        <!-- Responsive Design -->
+        <section class="documentation-card">
+
+            <h2>5. Responsive Design and Accessibility</h2>
+
+            <p>
+                Bootstrap's responsive grid system and custom
+                CSS media queries were used to adapt the
+                website to different screen sizes.
+            </p>
+
+            <ul>
+                <li>Responsive navigation with a mobile menu.</li>
+                <li>Flexible card layouts and responsive images.</li>
+                <li>Alternative text for meaningful images.</li>
+                <li>Accessible labels for interactive controls.</li>
+                <li>ARIA attributes for modal and filter interactions.</li>
+                <li>Reduced-motion support for selected animations.</li>
+                <li>Consistent typography and colour usage.</li>
+            </ul>
+
+            <p>
+                The website was tested using browser developer
+                tools to review its layout and functionality
+                across desktop, tablet and mobile screen sizes.
+            </p>
+
+        </section>
+
+        <!-- Technologies -->
+        <section class="documentation-card">
+
+            <h2>6. Technologies Used</h2>
+
+            <ul>
+                <li>HTML5 – Website structure.</li>
+                <li>CSS3 – Custom styling and responsive design.</li>
+                <li>JavaScript – Custom interactive functionality.</li>
+                <li>Bootstrap 5 – Responsive layout and components.</li>
+                <li>Bootstrap Icons – Visual communication.</li>
+                <li>Google Fonts – Typography.</li>
+                <li>Visual Studio Code – Development environment.</li>
+                <li>Live Server – Local development and testing.</li>
+            </ul>
+
+        </section>
+
+        <!-- Hosted Website -->
+        <section class="documentation-card">
+
+            <h2>7. Hosted Website</h2>
+
+            <p>
+                The public portfolio URL will be added
+                following deployment.
+            </p>
+
+        </section>
+
+        <!-- Conclusion -->
+        <section class="documentation-card">
+
+            <h2>8. Conclusion</h2>
+
+            <p>
+                This portfolio demonstrates my ability to
+                develop a responsive and interactive website
+                using Bootstrap and custom web technologies.
+            </p>
+
+            <p>
+                The project allowed me to apply principles of
+                visual hierarchy, consistency, accessibility
+                and user-centred design while presenting my
+                academic and professional experience in a
+                structured and visually engaging format.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="portfolio-footer text-center">
+
+        <p>&copy; 2026 Sinead Bankole</p>
+
+        <p>Data Visualisation – CA2 Documentation</p>
+
+        <a href="index.html" class="btn btn-light">
+            Return to Portfolio
+        </a>
+
+    </footer>
+
+</body>
+</html>
